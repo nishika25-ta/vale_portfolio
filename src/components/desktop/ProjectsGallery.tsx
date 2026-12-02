@@ -8,6 +8,7 @@ import styles from './projects.module.css';
 const categories = ['All work', 'AI & systems', 'Mobile & AR', 'Utilities'] as const;
 
 const summaries: Record<string, string> = {
+  CoNET: 'An Android tablet as a second Windows monitor, at about 141 fps over USB or Wi-Fi.',
   One_in_All: 'Claude Code, Codex, and Hermes side by side in one desktop window.',
   XAI: 'Explainable malware detection with 412 PE-file features, SHAP explanations, and EMBER support up to 1.1M samples.',
   Palm_Detection: 'Oil-palm anomaly detection from aerial imagery at 92% accuracy.',
@@ -37,7 +38,7 @@ export function ProjectsGallery({
   const projects = showcaseData.filter((item) => {
     const matchesCategory =
       category === 'All work' ||
-      (category === 'AI & systems' && ['One_in_All', 'XAI', 'Palm_Detection', 'DarkLace'].includes(item.folder)) ||
+      (category === 'AI & systems' && ['CoNET', 'One_in_All', 'XAI', 'Palm_Detection', 'DarkLace'].includes(item.folder)) ||
       (category === 'Mobile & AR' && ['Super_Dim', 'UNIMAS_AR'].includes(item.folder)) ||
       (category === 'Utilities' && item.folder === 'file_converter');
 

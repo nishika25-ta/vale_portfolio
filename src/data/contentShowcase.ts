@@ -6,6 +6,25 @@ import type { ShowcaseItem } from '../types/portfolio';
  */
 const FOLDER_MANIFEST = [
   {
+    folder: 'CoNET',
+    title: 'CoNET',
+    category: 'Systems · Windows & Android',
+    featured: true,
+    desc: 'Turns an Android tablet into a second monitor for Windows, over a USB cable or Wi-Fi. The PC captures a virtual monitor, encodes it on the graphics card and streams it to the tablet, which sends pen and touch back. Reaches about 141 fps at 2880 × 1800 with about 6.4 ms from capture to the wire. Every session is paired by PIN and encrypted, and the PC and tablet find each other by themselves. Extends the open-source XDisplay, and fixes its blank screen on hybrid Intel + NVIDIA laptops.',
+    tags: ['Rust', 'Kotlin', 'Media Foundation', 'Android NDK'],
+    files: [
+      'icons/conet_logo.webp',
+      'conet_windows.webp',
+      'conet_windows_dark.webp',
+      'conet_tablet_waiting.webp',
+      'conet_tablet_panel.webp',
+    ],
+    links: [
+      { label: 'Download for Windows', href: 'https://github.com/nishika25-ta/CoNET/releases/latest' },
+      { label: 'Source code', href: 'https://github.com/nishika25-ta/CoNET' },
+    ],
+  },
+  {
     folder: 'One_in_All',
     title: 'One-in-All',
     category: 'Developer Tools · AI',
