@@ -10,6 +10,7 @@ const categories = ['All work', 'AI & systems', 'Mobile & AR', 'Utilities'] as c
 const summaries: Record<string, string> = {
   CoNET: 'An Android tablet as a second Windows monitor, at about 141 fps over USB or Wi-Fi.',
   One_in_All: 'Claude Code, Codex, and Hermes side by side in one desktop window.',
+  Dunderlala: 'A 3D office where a team of Claude Code agents works on your project.',
   XAI: 'Explainable malware detection with 412 PE-file features, SHAP explanations, and EMBER support up to 1.1M samples.',
   Palm_Detection: 'Oil-palm anomaly detection from aerial imagery at 92% accuracy.',
   DarkLace: 'Chat-style meeting assistant in an always-on-top window, with live voice input and streamed answers.',
@@ -38,7 +39,7 @@ export function ProjectsGallery({
   const projects = showcaseData.filter((item) => {
     const matchesCategory =
       category === 'All work' ||
-      (category === 'AI & systems' && ['CoNET', 'One_in_All', 'XAI', 'Palm_Detection', 'DarkLace'].includes(item.folder)) ||
+      (category === 'AI & systems' && ['CoNET', 'One_in_All', 'Dunderlala', 'XAI', 'Palm_Detection', 'DarkLace'].includes(item.folder)) ||
       (category === 'Mobile & AR' && ['Super_Dim', 'UNIMAS_AR'].includes(item.folder)) ||
       (category === 'Utilities' && item.folder === 'file_converter');
 

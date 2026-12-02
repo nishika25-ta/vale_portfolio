@@ -38,6 +38,16 @@ const FOLDER_MANIFEST = [
     ],
   },
   {
+    folder: 'Dunderlala',
+    title: 'The Dunderlala',
+    category: 'Developer Tools · AI',
+    featured: false,
+    desc: 'A 3D office dashboard for a team of Claude Code agents. You chat with the team lead while the cast walks, works and delivers in a Three.js office, and each character runs real tasks in your project folder through the Claude Code CLI. Plain-English orders like “everyone go to the conference room” are acted out in the browser for free. A lean mode cuts the context of a short message from 69k to 27k tokens, and live meters show the 5-hour and weekly plan usage. Also runs on Gemini, Codex or any OpenAI-compatible API. Zero npm dependencies.',
+    tags: ['Node.js', 'Three.js', 'Claude Code CLI', 'JavaScript'],
+    files: ['icons/dunderlala_icon.webp', 'dunderlala_dashboard.webp', 'dunderlala_office.webp'],
+    links: [{ label: 'Source code', href: 'https://github.com/nishika25-ta/DunderLala' }],
+  },
+  {
     folder: 'XAI',
     title: 'XAI-PE Analyzer',
     category: 'Security · ML',
